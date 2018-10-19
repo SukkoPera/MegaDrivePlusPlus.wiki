@@ -2,7 +2,7 @@ This diagram covers at least the following logic board revisions:
 * PC BD MD2 VA1 PAL
 * PC BD MD2 VA1.0 PAL
 
-**IMPORTANT NOTE: I am almost certain that the +5V and GND points in the diagram below are swapped! Please check with a multimeter before connecting your chip!**
+**IMPORTANT NOTE: The +5V and GND points in the diagram below are swapped!**
 
 [[images/md2.png]]
 
