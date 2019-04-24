@@ -1,3 +1,8 @@
+# WARNING: THIS PAGE IS OUTDATED!
+### This page was written for the first release of MegaDrive++. It is left here for reference, but it no longer applies to the current version of the software. See [[Legacy Branch]] for more information.
+
+---
+
 Follow these instructions to prepare your own modchip. If you prefer getting a chip that is ready to install, contact me. If I get enough requests I might start selling pre-flashed chip + leds for a nominal fee.
 
 1. **Download the Arduino IDE** (latest **stable** version from https://www.arduino.cc/en/Main/Software) and install it.
