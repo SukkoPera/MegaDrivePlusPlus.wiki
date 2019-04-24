@@ -18,16 +18,16 @@ Installation involves a few steps:
 
    * The first one uses the same points as the D4s/Seb mod (which is why we use their diagrams). The wires must be soldered between the colored points on the logic board diagram and the pins indicated in the wiring diagram, according to the following key:
 
-    | Color   | Signal             |
-    | ------- | ------------------ |
-    | Red     | +5V                |
-    | White   | Ground             |
-    | Orange  | Reset In           |
-    | Aqua    | Reset Out          |
-    | Yellow  | JP1/2 (Language)   |
-    | Green   | JP3/4 (Video Mode) |
-    | Purple  | Led Color 1        |
-    | Blue    | Led Color 2        |
+      | Color   | Signal             |
+      | ------- | ------------------ |
+      | Red     | +5V                |
+      | White   | Ground             |
+      | Orange  | Reset In           |
+      | Aqua    | Reset Out          |
+      | Yellow  | JP1/2 (Language)   |
+      | Green   | JP3/4 (Video Mode) |
+      | Purple  | Led Color 1        |
+      | Blue    | Led Color 2        |
 
    * The second set of wires goes between the chip and the Player 1 controller port. This time use the wiring diagram and [[this reference|Controller Pad Port Pinout]].
 
