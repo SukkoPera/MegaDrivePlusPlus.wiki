@@ -1,3 +1,8 @@
+# WARNING: THIS PAGE IS OUTDATED!
+### This page was written for the first release of MegaDrive++. It is left here for reference, but it no longer applies to the current version of the software. See [[Legacy Branch]] for more information.
+
+---
+
 **MegaDrive++ can run on several microcontrollers**, supporting different subsets of functionalities. It can probably be ported to many others with little effort, thanks to the flexibility of the Arduino platform.
 
 If you are not too much into the Arduino world, this variety can be confusing, so here's how to choose the best microcontroller for you:
