@@ -14,7 +14,24 @@
 
    Did you download the *readpad.S* file and put it in the same directory as *MegaDrivePlusPlus.ino* before compiling?
 
-4. **How does the Mega Drive/Genesis controller protocol work?**
+4. **I get an error similar to the following one during compiling, what shall I do?**
+  
+   ```
+   avrdude: stk500_recv(): programmer is not responding
+   avrdude: stk500_getsync() attempt 1 of 10: not in sync: resp=0x3a
+   ```
+  
+   Disconnect your controller before flashing.
+
+5. **Pin 0 on the Arduino Nano is actually the *second* pin. Is this an error in the silkscreen? What pin shall I solder to?**
+
+   The correct pin to solder pad port pin 9 is RX0, TX1 must have nothing connected. For some weird reason, TX1 is the first pin on the Nano, and RX0 is the second, but RX0 is still the correct pin to solder to.
+
+6. **I'm having troubles with the screen positioning: PAL mode is OK, but the NTSC mode is quite far off to the right - is this normal?**
+
+    MegaDrive++ only tells the console to switch to NTSC mode, it has no control on the signal that the console actually generates, so it cannot center (or de-center, for that matter) the display. Anyway all my consoles generate slightly different signals, luckily I run them through an upscaler so I can correct the image a bit.
+
+7. **How does the Mega Drive/Genesis controller protocol work?**
 
    A description of the Mega Drive controller protocol can be found at the following pages:
    - http://www.cs.cmu.edu/~chuck/infopg/segasix.txt
