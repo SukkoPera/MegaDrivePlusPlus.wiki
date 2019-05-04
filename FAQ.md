@@ -35,7 +35,7 @@
 
    No idea. Please report back if you have any information.
 
-7. **Does this work with Sega CD?**
+7. **Does this work with Sega (Mega) CD?**
 
    No idea. Please report back if you have any information.
 
