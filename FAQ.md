@@ -23,6 +23,10 @@
   
    Disconnect your controller before flashing.
 
+5. **Does this work with Sega CD?**
+
+   No idea. Please report back if you have any information.
+
 5. **Pin 0 on the Arduino Nano is actually the *second* pin. Is this an error in the silkscreen? What pin shall I solder to?**
 
    The correct pin to solder pad port pin 9 is RX0, TX1 must have nothing connected. For some weird reason, TX1 is the first pin on the Nano, and RX0 is the second, but RX0 is still the correct pin to solder to.
