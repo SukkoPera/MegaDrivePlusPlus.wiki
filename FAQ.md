@@ -14,7 +14,7 @@
 
    Did you download the *readpad.S* file and put it in the same directory as *MegaDrivePlusPlus.ino* before compiling?
 
-4. **I get an error similar to the following one when compiling, what shall I do?**
+4. **I get an error similar to the following one when compiling/flashing, what shall I do?**
   
    ```
    avrdude: stk500_recv(): programmer is not responding
@@ -29,7 +29,7 @@
    SendOnlySoftwareSerial.h: No such file or directory
    ```
 
-   You need to install [Nick Gammon's SendOnlySoftwareSerial library](https://github.com/nickgammon/SendOnlySoftwareSerial), but it's only needed if you enable debugging, so just disable it if you don't want to do that.
+   You need to install [Nick Gammon's SendOnlySoftwareSerial library](https://github.com/nickgammon/SendOnlySoftwareSerial), but it's only needed if you enable debugging, so just disable it if you didn't intend to do that.
 
 6. **Does this work with an adapter for Master System games?**
 
