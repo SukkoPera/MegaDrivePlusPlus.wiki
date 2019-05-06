@@ -18,6 +18,7 @@ These pictures are from an installation by Dermot Sweeney. They can be taken as 
 6. Complete installation, bottom side:
    [[images/image20190131_192604382.jpg]]
 
+## Video Guide
 Dermot has also made a series of videos about installing and troubleshooting MegaDrive++, check them out:
 
 [![Part 1](https://img.youtube.com/vi/Qx26ms2QTsQ/0.jpg)](https://www.youtube.com/watch?v=Qx26ms2QTsQ)
