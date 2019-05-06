@@ -1,6 +1,7 @@
 * [[Welcome!|Home]]
 * [[Installation]]
   * [[Chip Preparation]]
+  * [[Installation Example]]
   * [[IC BD M5 PAL|Installation on IC BD M5 PAL]]
   * [[IC BD M5 PAL VA4|Installation on IC BD M5 PAL VA4]]
   * [[Mega Drive 2|Installation on Mega Drive 2]]
