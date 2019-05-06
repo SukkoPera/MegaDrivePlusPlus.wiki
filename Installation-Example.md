@@ -20,7 +20,7 @@ These pictures are from an installation by Dermot Sweeney. They can be taken as 
 
 Dermot has also made a series of videos about installing and troubleshooting MegaDrive++, check them out:
 
-* [Part 1](https://www.youtube.com/watch?v=Qx26ms2QTsQ)
-* [Part 2](https://www.youtube.com/watch?v=h2Nh1QWUMEA)
-* [Part 3](https://www.youtube.com/watch?v=leDyQ1pqJn8)
-* [Part 4](https://www.youtube.com/watch?v=q1PwlB3KSBs)
+[![Part 1](https://img.youtube.com/vi/Qx26ms2QTsQ/0.jpg)](https://www.youtube.com/watch?v=Qx26ms2QTsQ)
+[![Part 2](https://img.youtube.com/vi/h2Nh1QWUMEA/0.jpg)](https://www.youtube.com/watch?v=h2Nh1QWUMEA)
+[![Part 3](https://img.youtube.com/vi/leDyQ1pqJn8/0.jpg)](https://www.youtube.com/watch?v=leDyQ1pqJn8)
+[![Part 4](https://img.youtube.com/vi/q1PwlB3KSBs/0.jpg)](https://www.youtube.com/watch?v=q1PwlB3KSBs)
