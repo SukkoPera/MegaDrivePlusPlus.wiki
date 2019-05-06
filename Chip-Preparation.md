@@ -62,7 +62,7 @@ MegaDrive++ comes as a normal Arduino sketch in source format, thus you will nee
 
 1. **Download the Arduino IDE** (latest **stable** version from https://www.arduino.cc/en/Main/Software) and install it.
 2. **Download MegaDrive++** and save it in a directory with the same name in your Arduino sketch folder. If you have no such folder, run the Arduino IDE once and it will be created.
-  **IMPORTANT**: You will need to put **both** the *MegaDrivePlusPlus.ino* and *readpad.S* files into the sketch folder. The former alone is NOT enough! If you don't include the latter, MD++ will not be able to read your controller input.
+  **IMPORTANT**: You will need to put **both** the *MegaDrivePlusPlus.ino* and *readpad.S* files into the sketch folder. The former alone is NOT enough! If you don't include the latter, MD++ will compile and flash fine but it will not be able to read your controller input.
 3. **Select _Open_** from the _File_ menu and navigate to where you saved MegaDrive++.
 4. Make sure that the **type of board** in the _Tools_ menu is set to *Arduino Nano*.
 5. **Connect your board** through USB.
