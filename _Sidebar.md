@@ -9,6 +9,6 @@
   * [[Sega Six Button Controller Hardware Info]]
   * [[Interface Protocol of SEGA MegaDrive's 6 Button Controller]]
 * [[FAQ]]
-* Legacy pages
+* [[Legacy Branch]]
   * [[Choosing a Microcontroller]]
   * [[Chip Preparation (Legacy)]]
