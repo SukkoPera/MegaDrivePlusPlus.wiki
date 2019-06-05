@@ -59,7 +59,7 @@ Installation involves a few steps:
 
      [[images/PadPortPinout.jpg]]
 
-     Make sure to use the right controller port! **When the logic board is flipped over, Player 1 port is the rightmost one**, while Player 2 port is the leftmost one.
+     Make sure to use the right controller port! **When the logic board is flipped over, the Player 1 port is the rightmost one**, while the Player 2 port is the leftmost one.
 
     * In the end you should be left with the pins in square brackets: these are all optional and are used to drive a LED so that it indicates the current mode, or even an LCD screen that might be useful for debugging.
 
