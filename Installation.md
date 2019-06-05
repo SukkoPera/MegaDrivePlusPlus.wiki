@@ -61,6 +61,6 @@ Installation involves a few steps:
 
      Make sure to use the right controller port! **When the logic board is flipped over, the Player 1 port is the rightmost one**, while the Player 2 port is the leftmost one.
 
-    * In the end you should be left with the pins in square brackets: these are all optional and are used to drive a LED so that it indicates the current mode, or even an LCD screen that might be useful for debugging.
+    * In the end you should be left with the pins in square brackets: these are all optional and are used to drive a LED so that it indicates the current mode, or even an LCD screen that might be useful for debugging. Please refer directly to the source code for more information about this.
 
 5. Finally, test and reassemble your console! Note that you will probably have to **use an RGB cable to get the new modes to display correctly** on your TV. I recommend getting one from [retro gaming cables](https://www.retrogamingcables.co.uk/games-consoles/sega): they might not be the cheapest, but they are very high quality and will give you the best possible video!
