@@ -8,7 +8,7 @@
 * Tech Docs
   * [[Sega Six Button Controller Hardware Info]]
   * [[Interface Protocol of SEGA MegaDrive's 6 Button Controller]]
-* [[FAQ/Troubleshooting]]
+* [[FAQ/Troubleshooting|FAQ and Troubleshooting]]
 * [[Legacy Branch]]
   * [[Choosing a Microcontroller]]
   * [[Chip Preparation (Legacy)]]
