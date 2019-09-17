@@ -18,11 +18,11 @@
 
    MegaDrive++ needs a game to be inserted in order to snoop button presses correctly, it won't work if the console is powered on but no cartridge is inserted. Also, note that games are not always constantly polling the controller (for example they might not do it during cutscenes), so in those moments IGR and other combos might not get detected.
 
-5. How can I test if all buttons are detected correctly?
+5. **How can I test if everything is working correctly?**
 
-   Your Arduino board has a few leds. One is marked L and it should light up whenever any button is pressed.
+   First of all, put on a known-hassle-free game, such as the first *Sonic*. The note that your Arduino board has a few leds, one of which shall be marked L: it should light up whenever any button is pressed. Once you made sure that all buttons are detected, try all the combos and check that the mode led and video mode change as desired. Then try the IGR combo. Finally try the Reset button, both for resetting and changing modes.
 
-6. The RX led lights up when I press the C button!
+6. **The RX led lights up when I press the C button!**
 
    Correct, that's a side effect of the wiring, you can safely ignore that or unsolder that led, at your preference.
    
