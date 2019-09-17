@@ -18,7 +18,15 @@
 
    MegaDrive++ needs a game to be inserted in order to snoop button presses correctly, it won't work if the console is powered on but no cartridge is inserted. Also, note that games are not always constantly polling the controller (for example they might not do it during cutscenes), so in those moments IGR and other combos might not get detected.
 
-5. **I get an error similar to the following one when compiling/flashing, what shall I do?**
+5. How can I test if all buttons are detected correctly?
+
+   Your Arduino board has a few leds. One is marked L and it should light up whenever any button is pressed.
+
+6. The RX led lights up when I press the C button!
+
+   Correct, that's a side effect of the wiring, you can safely ignore that or unsolder that led, at your preference.
+   
+7. **I get an error similar to the following one when compiling/flashing, what shall I do?**
   
    ```
    avrdude: stk500_recv(): programmer is not responding
@@ -27,7 +35,7 @@
   
    Disconnect your controller before flashing.
 
-6. **I get the following error when compiling, what shall I do?**
+8. **I get the following error when compiling, what shall I do?**
 
    ```
    SendOnlySoftwareSerial.h: No such file or directory
@@ -35,29 +43,29 @@
 
    You need to install [Nick Gammon's SendOnlySoftwareSerial library](https://github.com/nickgammon/SendOnlySoftwareSerial), but it's only needed if you enable debugging, so just disable it if you didn't intend to do that.
 
-7. **Does this work with an adapter for Master System games?**
+9. **Does this work with an adapter for Master System games?**
 
    No idea. Please report back if you have any information.
 
-8. **Does this work on the Sega (Mega) CD?**
+10. **Does this work on the Sega (Mega) CD?**
 
-   No idea. Please report back if you have any information.
+    No idea. Please report back if you have any information.
 
-9. **Does this work on the Sega Saturn?**
+11. **Does this work on the Sega Saturn?**
 
-   The switchless mods on the Mega Drive and Saturn are basically the same, as the original D4s/Seb mod works with both with exactly the same code and the same PIC. Although, While it sounds simple enough, the Saturn controller protocol is not compatibile with the Mega Drive's, so MegaDrive++ *should* work for region/video mode setting, but you will only be able to use the reset button to switch modes. No mode switch through the controller and no IGR functions will be available.
+    The switchless mods on the Mega Drive and Saturn are basically the same, as the original D4s/Seb mod works with both with exactly the same code and the same PIC. Although, While it sounds simple enough, the Saturn controller protocol is not compatibile with the Mega Drive's, so MegaDrive++ *should* work for region/video mode setting, but you will only be able to use the reset button to switch modes. No mode switch through the controller and no IGR functions will be available.
 
    Anyway no tests have been made in this regard, so this is not supported, try it at your own risk.
 
-10. **Pin 0 on the Arduino Nano is actually the *second* pin. Is this an error in the silkscreen? What pin shall I solder to?**
+12. **Pin 0 on the Arduino Nano is actually the *second* pin. Is this an error in the silkscreen? What pin shall I solder to?**
 
     The correct pin to solder pad port pin 9 is RX0, TX1 must have nothing connected. For some weird reason, TX1 is the first pin on the Nano, and RX0 is the second, but RX0 is still the correct pin to solder to.
 
-12. **I'm having troubles with the screen positioning: PAL mode is OK, but the NTSC mode is quite far off to the right - is this normal?**
+13. **I'm having troubles with the screen positioning: PAL mode is OK, but the NTSC mode is quite far off to the right - is this normal?**
 
     MegaDrive++ only tells the console to switch to NTSC mode, it has no control on the signal that the console actually generates, so it cannot center (or de-center, for that matter) the display. Anyway all my consoles generate slightly different signals, luckily I run them through an upscaler so I can correct the image a bit.
 
-12. **How does the Mega Drive/Genesis controller protocol work?**
+14. **How does the Mega Drive/Genesis controller protocol work?**
 
     A description of the Mega Drive controller protocol can be found at the following pages:
     - http://www.cs.cmu.edu/~chuck/infopg/segasix.txt
