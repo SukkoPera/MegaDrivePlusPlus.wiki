@@ -46,6 +46,13 @@ Connections of pins in square brackets are optional. All the others are mandator
 
 I recommend *putting a (Schottky) diode on the 5V line* (1N5817 will be fine, cathode towards Arduino), so that the console does not get power while Arduino is connected to the PC. That way you will be able to do firmware updates without removing the board from the console, and to keep it connected to the PC and read debug messages on the serial console, if you ever need that.
 
+## Bootloader
+When Arduino Uno switched to the then-new _Optiboot_ bootloader, the Nano was left behind. Only recently official boards have begun shipping with the newer bootloader. Clones are probably still using the older one.
+
+The newer bootloader has a lot of improvements, one of which is particularly interesting for our purposes: it boots user code muuuuch sooner. This means that MegaDrive++ can set the the desired language and region sooner, hopefully sooner than games with region protection check for them. [I took some measurements](https://github.com/SukkoPera/MegaDrivePlusPlus/issues/5#issuecomment-573686220) which show that the region and language lines are set in ~74 _milliseconds_ since power-up when using Optiboot, vs. ~1.46 _seconds_ when using the old Nano bootloader.
+
+I still don't know if this is quick enough to bypass region checks in all games (Feedback needed!), but still I would recommend to make sure your Nano is using Optiboot. You need an ISP programmer (or a second Arduino) to flash the bootloader. The procedure for doing so is relatively easy, I recommend googling around for instructions or videos. [This guide](https://www.instructables.com/id/How-To-Burn-a-Bootloader-to-Clone-Arduino-Nano-30/) looks reasonable, but I haven't checked it thoroughly. Just treat your Nano as an Uno board though, when choosing the board type from the menus.
+
 ## Options
 MegaDrive++ can optionally show some useful information on an LCD display (the common 16x4 type) while it is running. It looks ugly actually if you somehow embed it into the console. It is meant mainly as a debug tool, to see what mode the console is set in, what buttons you press, etc... Probably it's only useful for me, so don't worry too much about it :).
 
