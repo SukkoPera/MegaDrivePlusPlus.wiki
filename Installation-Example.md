@@ -25,4 +25,4 @@ Dermot has also made a series of videos about installing and troubleshooting Meg
 [![Part 2](https://img.youtube.com/vi/h2Nh1QWUMEA/0.jpg)](https://www.youtube.com/watch?v=h2Nh1QWUMEA)
 [![Part 3](https://img.youtube.com/vi/leDyQ1pqJn8/0.jpg)](https://www.youtube.com/watch?v=leDyQ1pqJn8)
 [![Part 4](https://img.youtube.com/vi/q1PwlB3KSBs/0.jpg)](https://www.youtube.com/watch?v=q1PwlB3KSBs)
-[![Newer Video of a quick installation (No Controller Tapping)](https://img.youtube.com/vi/byvPf0skkLw/0.jpg))](https://www.youtube.com/watch?v=byvPf0skkLw)
+[![Newer Video of a quick installation (No Controller Tapping)](https://img.youtube.com/vi/byvPf0skkLw/0.jpg)](https://www.youtube.com/watch?v=byvPf0skkLw)
