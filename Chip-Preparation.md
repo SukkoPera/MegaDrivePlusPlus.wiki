@@ -44,7 +44,7 @@ If you have already modded your console with the D4s/Seb mod and you don't feel 
 
 Connections of pins in square brackets are optional. All the others are mandatory.
 
-I recommend *putting a (Schottky) diode on the 5V line* (1N5817 will be fine, cathode towards Arduino), so that the console does not get power while Arduino is connected to the PC. That way you will be able to do firmware updates without removing the board from the console, and to keep it connected to the PC and read debug messages on the serial console, if you ever need that.
+I recommend *putting a (Schottky) diode on the 5V line* (1N5817/8/9 will be fine, cathode towards Arduino), so that the console does not get power while Arduino is connected to the PC. That way you will be able to do firmware updates without removing the board from the console, and to keep it connected to the PC and read debug messages on the serial console, if you ever need that.
 
 ## Bootloader
 When Arduino Uno switched to the then-new _Optiboot_ bootloader, the Nano was left behind. Only recently official boards have begun shipping with the newer bootloader. Clones are probably still using the older one.
