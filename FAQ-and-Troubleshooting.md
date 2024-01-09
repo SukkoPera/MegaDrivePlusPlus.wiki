@@ -49,13 +49,13 @@
 
 10. **Does this work on the Sega (Mega) CD?**
 
-    No idea. Please report back if you have any information.
+    I haven't tested this personally, as unfortunately I don't own a Mega CD unit, but Jon Nielsen reported it does. (Thanks!)
 
 11. **Does this work on the Sega Saturn?**
 
     The switchless mods on the Mega Drive and Saturn are basically the same, as the original D4s/Seb mod works with both with exactly the same code and the same PIC. Although, While it sounds simple enough, the Saturn controller protocol is not compatibile with the Mega Drive's, so MegaDrive++ *should* work for region/video mode setting, but you will only be able to use the reset button to switch modes. No mode switch through the controller and no IGR functions will be available.
 
-   Anyway no tests have been made in this regard, so this is not supported, try it at your own risk.
+    Anyway no tests have been made in this regard, so this is not supported, try it at your own risk.
 
 12. **Pin 0 on the Arduino Nano is actually the *second* pin. Is this an error in the silkscreen? What pin shall I solder to?**
 
