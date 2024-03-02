@@ -5,6 +5,7 @@
   * [[IC BD M5 PAL|Installation on IC BD M5 PAL]]
   * [[IC BD M5 PAL VA4|Installation on IC BD M5 PAL VA4]]
   * [[IC BD M5 USA VA2|https://github.com/SukkoPera/MegaDrivePlusPlus/issues/25]]
+  * [[IC BD M5 JAP VA4|https://github.com/SukkoPera/MegaDrivePlusPlus/issues/24]]
   * [[PC BD MD2 VA0 PAL|https://github.com/SukkoPera/MegaDrivePlusPlus/issues/21]]
   * [[PC BD MD2 VA1.8 JAP|https://github.com/SukkoPera/MegaDrivePlusPlus/issues/26]]
   * [[Mega Drive 2|Installation on Mega Drive 2]]
