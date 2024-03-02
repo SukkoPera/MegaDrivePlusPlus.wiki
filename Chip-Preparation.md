@@ -32,8 +32,8 @@ If you have already modded your console with the D4s/Seb mod and you don't feel 
                     | [ ]A7              INT0/D2[X] | Pad Port Pin 7
                 +5V | [X]5V                  GND[X] | GND
                     | [ ]RST                 RST[ ] |
-                    | [ ]GND   5V MOSI GND   TX1[ ] |
-                    | [ ]Vin   [ ] [ ] [ ]   RX0[X] | Pad Port Pin 9
+                    | [ ]GND   5V MOSI GND   RX0[X] | Pad Port Pin 9
+                    | [ ]Vin   [ ] [ ] [ ]   TX1[ ] |
                     |          [ ] [ ] [ ]          |
                     |          MISO SCK RST         |
                     | NANO-V3                       |
