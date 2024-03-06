@@ -45,7 +45,7 @@
 
 9. **Does this work with an adapter for Master System games?**
 
-   No idea. Please report back if you have any information.
+   [Yago2016-dog](https://github.com/Yago2016-dog) reports that with Master System games running from a flashcart neither the IGR nor the region change from the pad works. But it does work to change the region using the reset button.
 
 10. **Does this work on the Sega (Mega) CD?**
 
